@@ -4,11 +4,17 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tw:build": "npx @tailwindcss/cli -i ./tailwind4-layout/src/input.css -o ./tailwind4-layout/dist/output.css",
+    "tw:watch": "npx @tailwindcss/cli -i ./tailwind4-layout/src/input.css -o ./tailwind4-layout/dist/output.css --watch"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
     "bootstrap": "^5.0.1"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/cli": "^4.0.0"
   }
 }
